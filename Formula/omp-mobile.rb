@@ -2,15 +2,15 @@
 class OmpMobile < Formula
   desc "Mac companion for OMP Mobile: your live OMP sessions on your iPhone"
   homepage "https://github.com/henrysouchien/omp-mobile"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   if Hardware::CPU.arm?
-    url "https://github.com/henrysouchien/omp-mobile/releases/download/v0.1.0/ompm-darwin-arm64"
-    sha256 "64328d99d795ff7cb415bbf0b425fe958e19cbc30efc356f02b43123eb8a98bd"
+    url "https://github.com/henrysouchien/omp-mobile/releases/download/v0.1.1/ompm-darwin-arm64"
+    sha256 "b8322c788406de2b26cf83e770d468445deae3b51a807a17cf9ffe7106fa168a"
   else
-    url "https://github.com/henrysouchien/omp-mobile/releases/download/v0.1.0/ompm-darwin-x64"
-    sha256 "7dd77ed6eb321e99917fa8bfb926cf1b10de76f421f2822a0879964fe93a2249"
+    url "https://github.com/henrysouchien/omp-mobile/releases/download/v0.1.1/ompm-darwin-x64"
+    sha256 "0620690fc55cbb98d20f12e055d981abd87440c51661528c2d03a250ffb96dd7"
   end
 
   depends_on :macos
